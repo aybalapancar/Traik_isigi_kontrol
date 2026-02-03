@@ -1,0 +1,1 @@
+# Traik_isigi_kontrol
